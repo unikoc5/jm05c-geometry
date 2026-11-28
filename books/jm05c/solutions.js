@@ -349,38 +349,31 @@ export const SOLUTIONS = [
   },
 
   {
-    // Pins sit in the gaps beside the solids. (b) is to the right of this region.
+    // Pins in the gaps beside each solid; region spans both columns so nothing overflows.
     id: "q13",
     boxes: [{
       bare: true,
       steps: [
-        pin(198, 108, 292, 128, "(a) $V = 6$ ,", { left: true }),
-        pin(198, 130, 292, 150, "$E = 9$ ,", { left: true }),
-        pin(198, 152, 292, 172, "$F = 5$", { left: true }),
-        pin(452, 100, 545, 120, "(b) $V = 5$ ,", { left: true }),
-        pin(452, 122, 545, 142, "$E = 8$ ,", { left: true }),
-        pin(452, 144, 545, 164, "$F = 5$", { left: true }),
+        pin(210, 112, 340, 140, "(a) $V = 6$, $E = 9$, $F = 5$", { left: true }),
+        pin(430, 112, 545, 140, "(b) $V = 5$, $E = 8$, $F = 5$", { left: true }),
       ],
     }],
   },
 
   {
-    // (b) and (d) pins sit past the solids, to the right of this region.
+    // Pins in the gaps beside each solid; region spans both columns so nothing overflows.
     id: "q14",
     boxes: [{
       bare: true,
       steps: [
-        pin(204, 296, 336, 316, "(a) (i) yes", { left: true }),
-        pin(204, 318, 336, 338, "(ii) yes", { left: true }),
-        pin(204, 340, 336, 360, "cross-section: a C", { left: true }),
-        pin(468, 292, 548, 312, "(b) (i) no", { left: true }),
-        pin(468, 314, 548, 334, "(ii) yes", { left: true }),
-        pin(468, 336, 548, 356, "an ellipse", { left: true }),
-        pin(204, 412, 336, 432, "(c) (i) no", { left: true }),
-        pin(204, 434, 336, 454, "(ii) no", { left: true }),
-        pin(478, 406, 548, 426, "(d) (i) yes", { left: true }),
-        pin(478, 428, 548, 448, "(ii) yes", { left: true }),
-        pin(478, 450, 548, 470, "a hexagon", { left: true }),
+        pin(204, 296, 340, 320, "(a) (i) yes", { left: true }),
+        pin(204, 322, 340, 346, "(ii) yes · cross-section: a C", { left: true }),
+        pin(455, 296, 545, 320, "(b) (i) no", { left: true }),
+        pin(455, 322, 545, 346, "(ii) yes · an ellipse", { left: true }),
+        pin(204, 410, 340, 434, "(c) (i) no", { left: true }),
+        pin(204, 436, 340, 460, "(ii) no", { left: true }),
+        pin(455, 410, 545, 434, "(d) (i) yes", { left: true }),
+        pin(455, 436, 545, 460, "(ii) yes · a hexagon", { left: true }),
       ],
     }],
   },
