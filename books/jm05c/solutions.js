@@ -4,9 +4,10 @@
  * Grid sketches in the ANS are described in words. MC letters are the ones marked on ANS pp. 7–8.
  */
 
-import { m, t, h, align, pin } from "../../engine/authoring.js";
+import { m, t, h, align, pin, table } from "../../engine/authoring.js";
 
 const sum = "∠ sum of △";
+const VEF = (x0, x1, v, e, f) => table({ pin: "left", at: { xs: [x0, x1], ys: [102, 124, 146, 168] }, rows: [[`$V = ${v}$ ,`], [`$E = ${e}$ ,`], [`$F = ${f}$`]] });
 
 export const SOLUTIONS = [
   {
@@ -349,31 +350,31 @@ export const SOLUTIONS = [
   },
 
   {
-    // Pins in the gaps beside each solid; region spans both columns so nothing overflows.
+    // As on the ANS: each answer just right of its own solid.
     id: "q13",
     boxes: [{
       bare: true,
       steps: [
-        pin(210, 112, 340, 140, "(a) $V = 6$, $E = 9$, $F = 5$", { left: true }),
-        pin(430, 112, 545, 140, "(b) $V = 5$, $E = 8$, $F = 5$", { left: true }),
+        VEF(198, 290, 6, 9, 5),
+        VEF(462, 554, 5, 8, 5),
       ],
     }],
   },
 
   {
-    // Pins in the gaps beside each solid; region spans both columns so nothing overflows.
+    // As on the ANS: (i) and (ii) just right of each solid. ANS sketches the sections; named here.
     id: "q14",
     boxes: [{
       bare: true,
       steps: [
-        pin(204, 296, 340, 320, "(a) (i) yes", { left: true }),
-        pin(204, 322, 340, 346, "(ii) yes · cross-section: a C", { left: true }),
-        pin(455, 296, 545, 320, "(b) (i) no", { left: true }),
-        pin(455, 322, 545, 346, "(ii) yes · an ellipse", { left: true }),
-        pin(204, 410, 340, 434, "(c) (i) no", { left: true }),
-        pin(204, 436, 340, 460, "(ii) no", { left: true }),
-        pin(455, 410, 545, 434, "(d) (i) yes", { left: true }),
-        pin(455, 436, 545, 460, "(ii) yes · a hexagon", { left: true }),
+        pin(200, 300, 324, 320, "(a) (i) yes", { left: true }),
+        pin(200, 326, 324, 346, "(ii) yes, a C shape", { left: true }),
+        pin(462, 300, 566, 320, "(b) (i) no", { left: true }),
+        pin(462, 326, 566, 346, "(ii) yes, a circle", { left: true }),
+        pin(200, 418, 324, 438, "(c) (i) no", { left: true }),
+        pin(200, 444, 324, 464, "(ii) no", { left: true }),
+        pin(472, 418, 568, 438, "(d) (i) yes", { left: true }),
+        pin(472, 444, 568, 464, "(ii) yes, a hexagon", { left: true }),
       ],
     }],
   },

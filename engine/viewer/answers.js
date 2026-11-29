@@ -862,6 +862,16 @@ function fit(page, q, qa) {
   const x0 = q.region[0];
   const H = regionHeight(q);
   const k = BASE * (sol.scale ?? 1);
+  // Pins sit on their own page points: the box behind them is zero-wide, so the
+  // flow checks below would always reject it and send the answer into scroll mode.
+  if (full.every((b) => b.box.bare && b.items.every((e) => e.step.table?.pin && e.step.table.at))) {
+    const inner = qa.querySelector(".qa-in");
+    inner.style.width = `${q.region[2] - x0}px`;
+    inner.style.setProperty("--k", k);
+    qa.classList.remove("tight");
+    finish(q, qa, renderPlan(inner, full, q.id), 0, "scroll");
+    return;
+  }
   // One control column stays clear. The width also stops a margin short of a
   // figure beside the region, so the working and the step buttons leave it clear.
   const W = answerRight(q, qa, 0, false);
